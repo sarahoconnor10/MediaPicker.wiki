@@ -1,5 +1,6 @@
 ## What is MediaPicker?
 _*MediaPicker is best used as a Mobile App!_
+_*To use run this app, you must install @capacitor/keyboard, @capacitor/geolocation, and @ionic/storage-angular_
 
 MediaPicker is an app designed to allow users to find movies to watch.
 
